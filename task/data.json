@@ -1,0 +1,5 @@
+{
+  "john": { "name": "John Doe", "age": 28, "city": "New York" },
+  "sara": { "name": "Sara Khan", "age": 32, "city": "London" },
+  "raj": { "name": "Raj Patel", "age": 25, "city": "Mumbai" }
+}
